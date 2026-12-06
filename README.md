@@ -1,23 +1,24 @@
 <h1 align="center">Hello! I'm Michael :)</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Mechatronic+Engineering+%28Space%29+%2B+Finance;Automation+%7C+Robotics+%7C+Embedded+Systems;High-tech+manufacturing+%7C+Mining+%7C+Defence+%7C+Space" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Mechatronic+Engineering+%28Space%29+%2B+Finance;Automation+%7C+Robotics+%7C+Embedded+Systems;Corporate+Finance+%7C+Investment+%7C+Trading" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/University%20of%20Sydney-3rd%20year-red?style=for-the-badge" alt="University of Sydney 3rd year badge" />
-  <img src="https://img.shields.io/badge/Mechatronic%20Engineering%20%28with%20Space%29-Finance-blue?style=for-the-badge" alt="Mechatronic Engineering with Space and Finance badge" />
+  <img src="https://img.shields.io/badge/Mechatronic%20Engineering-University%20of%20Sydney%20%7C%204th%20Year-blue?style=for-the-badge" alt="Mechatronic Engineering, University of Sydney, 4th year" />
+  <img src="https://img.shields.io/badge/Finance-red?style=for-the-badge" alt="Finance" />
 </p>
 
 <br />
 
-I'm in my 3rd year of a 5.5 year degree studying Mechatronic Engineering (with Space) and Finance at the University of Sydney.
+Hello! I'm Michael, entering my 4th year of uni studying Mechatronic (with Space) Engineering and Commerce (Finance) at the University of Sydney.
 
-I'm studying, and am primarily more interested in, the engineering side of things such as automation, robotics, and embedded systems, as well as the implementation of these studies into high-tech manufacturing, minerals and mining, defence, space, and other tech industries. I still have 3+ years left in my degree, so I'm still exploring career and industry options.
+This GitHub is just a collection of my own projects, although most of them are private.
+I'm always working on new projects while I'm not studying, working, or messing around...
 
-This GitHub page is just an amalgamation of personal/team competition work, unit projects, and other random repos that I have made (the public repos, at least).
+Feel free to reach out :)
 
-- Note that as of now (August 2026) this page has mostly private repos, and it'll be a while until I upload some newer projects :) 
+<a href="https://www.linkedin.com/in/michaelden/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" /></a>
 
 <br />
 
